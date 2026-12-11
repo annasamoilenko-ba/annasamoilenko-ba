@@ -13,4 +13,5 @@ As a business analyst, I bridge the gap between clients and developers. My 5 yea
 * **Tools:** Expert user of Jira and Confluence for backlog management.
 * **Strategy:** Stakeholder mapping, MVP definition, and Product Roadmapping.
 * **Design:** Prototyping and UX fundamentals.
+* **Languages:** English (B2), French (A2), Ukrainian (native)
 
