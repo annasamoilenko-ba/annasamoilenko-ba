@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**annasamoilenko-ba/annasamoilenko-ba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Business Analyst
 
-Here are some ideas to get you started:
+## Professional Profile
+As a business analyst, I bridge the gap between clients and developers. My 5 years in financial analysis and 6 in frontend development help me see both sides. Skilled in translating business needs into clear, actionable technical specifications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## Key Skills
+* **Requirements:** Elicitation, User Stories (INVEST), Use Cases, and Change Management.
+* **Technical BA:** SQL, API (Postman), Git, and SDLC (Agile/Scrum/Kanban), Excel
+* **Technical Front-End:** Typescript, Javascript, Node.js, Next.js, React.js, HTML, CSS
+* **Modeling:** Visualizing processes via UML, BPMN, and ER diagrams.
+* **Tools:** Expert user of Jira and Confluence for backlog management.
+* **Strategy:** Stakeholder mapping, MVP definition, and Product Roadmapping.
+* **Design:** Prototyping and UX fundamentals.
 -->
